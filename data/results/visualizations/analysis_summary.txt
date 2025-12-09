@@ -1,0 +1,36 @@
+============================================================
+SECURITY ANALYSIS SUMMARY
+============================================================
+
+Total Vulnerabilities Found: 69
+Unique Repositories with Vulnerabilities: 10
+Unique Vulnerability Types: 7
+Organizations Affected: 2
+Programming Languages Affected: 3
+
+Vulnerabilities by Severity:
+  HIGH: 62 (89.9%)
+  MEDIUM: 7 (10.1%)
+
+Top 5 Organizations by Vulnerability Count:
+  prefeiturasp: 67 (97.1%)
+  govbr: 2 (2.9%)
+
+Top 5 Vulnerability Types:
+  typescript.react.security.audit.react-dangerouslysetinnerhtm...: 54 (78.3%)
+  csharp.dotnet.security.audit.missing-or-broken-authorization...: 7 (10.1%)
+  csharp.lang.security.ad.jwt-tokenvalidationparameters-no-exp...: 4 (5.8%)
+  python.lang.security.audit.logging.logger-credential-leak.py...: 1 (1.4%)
+  python.lang.security.insecure-hash-algorithms-md5.insecure-h...: 1 (1.4%)
+
+Most Vulnerable Repositories:
+  prefeiturasp/SME-SIGPAE-FrontEnd: 52 vulnerabilities
+  prefeiturasp/SME-Prova-Serap-API: 5 vulnerabilities
+  prefeiturasp/SME-Prova-Serap-Acompanhamento-Api: 4 vulnerabilities
+  prefeiturasp/SME-PortalUniforme-FrontEnd: 2 vulnerabilities
+  prefeiturasp/SME-GIPE-MS-Anexo-da-Intercorrencia: 1 vulnerabilities
+  prefeiturasp/SME-EMFORPEF-Acessos: 1 vulnerabilities
+  govbr/mpdg.govbr.observatorio: 1 vulnerabilities
+  govbr/mpdg.govbr.faleconosco: 1 vulnerabilities
+  prefeiturasp/SME-SIGPAE-API: 1 vulnerabilities
+  prefeiturasp/SME-Conecta-Formacao: 1 vulnerabilities
